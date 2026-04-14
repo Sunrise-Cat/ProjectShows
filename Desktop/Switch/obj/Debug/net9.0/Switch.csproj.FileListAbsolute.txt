@@ -1,0 +1,14 @@
+E:\c#\23u04\first-c\Switch\bin\Debug\net9.0\Switch.exe
+E:\c#\23u04\first-c\Switch\bin\Debug\net9.0\Switch.deps.json
+E:\c#\23u04\first-c\Switch\bin\Debug\net9.0\Switch.runtimeconfig.json
+E:\c#\23u04\first-c\Switch\bin\Debug\net9.0\Switch.dll
+E:\c#\23u04\first-c\Switch\bin\Debug\net9.0\Switch.pdb
+E:\c#\23u04\first-c\Switch\obj\Debug\net9.0\Switch.GeneratedMSBuildEditorConfig.editorconfig
+E:\c#\23u04\first-c\Switch\obj\Debug\net9.0\Switch.AssemblyInfoInputs.cache
+E:\c#\23u04\first-c\Switch\obj\Debug\net9.0\Switch.AssemblyInfo.cs
+E:\c#\23u04\first-c\Switch\obj\Debug\net9.0\Switch.csproj.CoreCompileInputs.cache
+E:\c#\23u04\first-c\Switch\obj\Debug\net9.0\Switch.dll
+E:\c#\23u04\first-c\Switch\obj\Debug\net9.0\refint\Switch.dll
+E:\c#\23u04\first-c\Switch\obj\Debug\net9.0\Switch.pdb
+E:\c#\23u04\first-c\Switch\obj\Debug\net9.0\Switch.genruntimeconfig.cache
+E:\c#\23u04\first-c\Switch\obj\Debug\net9.0\ref\Switch.dll
